@@ -1,0 +1,50 @@
+{
+  "name": "angular-extension-boilerplate",
+  "version": "1.0.0",
+  "description": "Angular Chrome Extension Boilerplate",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "build-dev": "ng build --configuration=development",
+    "build-prod": "ng build --configuration=production",
+    "test": "ng test",
+    "pub:build": "npm run build-prod && npm run copy-files",
+    "copy-files": "cp dist/angular-extension-boilerplate/runtime.*.js extension/runtime.js && cp dist/angular-extension-boilerplate/polyfills.*.js extension/polyfills.js && cp dist/angular-extension-boilerplate/main.*.js extension/main.js && cp dist/angular-extension-boilerplate/styles.*.css extension/styles.css 2>/dev/null || cp dist/angular-extension-boilerplate/styles.css extension/styles.css"
+  },
+  "keywords": [
+    "angular",
+    "chrome-extension",
+    "boilerplate"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@angular/animations": "^14.2.0",
+    "@angular/common": "^14.2.0",
+    "@angular/compiler": "^14.2.0",
+    "@angular/core": "^14.2.0",
+    "@angular/forms": "^14.2.0",
+    "@angular/platform-browser": "^14.2.0",
+    "@angular/platform-browser-dynamic": "^14.2.0",
+    "@angular/router": "^14.2.0",
+    "rxjs": "~7.5.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.11.4"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^14.2.0",
+    "@angular/cli": "~14.2.0",
+    "@angular/compiler-cli": "^14.2.0",
+    "@types/chrome": "^0.0.193",
+    "@types/jasmine": "~4.0.0",
+    "@types/node": "20.8",
+    "jasmine-core": "~4.3.0",
+    "karma": "~6.4.0",
+    "karma-chrome-launcher": "~3.1.0",
+    "karma-coverage": "~2.2.0",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "~2.0.0",
+    "typescript": "~4.7.2"
+  }
+}
